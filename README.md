@@ -1,1 +1,1 @@
-# medidor-de-tens-o
+# medidor-de-deformacao
